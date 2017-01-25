@@ -6,7 +6,7 @@ We at NotionTheory hope to make Primrose into a project where anyone can feel co
 
 ## "Rules"
 
-For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are going to meant to guide you to do well."
+For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are meant to guide you to do well."
 
 ### Rule #1: Don't be afraid of being "incorrect".
 
