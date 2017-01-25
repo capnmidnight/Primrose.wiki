@@ -24,7 +24,7 @@ That means don't be afraid to change something I've written. Nobody owns this co
 
 ### Rule #3: Be nice.
 
-I have one "don't" rule, one place I am strict: don't intentionally make anyone else feel bad, and apologize if you unintentionally do so.
+I have one "don't" rule, one place I am strict: don't intentionally make anyone else feel bad, and apologize if you unintentionally do so. I wish I didn't have to say this and it was just assumed. We assume it when we talk to each other in person. But for some reason, people online sometimes forget that they are talking to other, real people. That's all I'm asking, please be the sort of polite individual that we expect out of each other when we meet in person. Always remember there is a real person on the other end of the TCP/IP connection.
 
 ## OK! Have fun!
 
