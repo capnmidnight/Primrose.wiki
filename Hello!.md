@@ -6,7 +6,7 @@ We at NotionTheory hope to make Primrose into a project where anyone can feel co
 
 ## "Rules"
 
-For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are going to help guide you to do well."
+For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are going to meant to guide you to do well."
 
 ### Rule #1: Don't be afraid of being "incorrect".
 
@@ -20,8 +20,14 @@ If you assume I'm always right, you'll assume you're wrong if you don't understa
 
 If anything at anytime is confusing or seems inconsistent, you're probably right. I'm here to help you learn, so don't be afraid to ask me questions, anywhere you feel most comfortable. You can ask in an issue here. You can [email me](mailto:sean@notiontheory.com). You can [DM me on Twitter](https://twitter.com/Sean_McBeth). You can [join the VR Theory Slack group](https://slofile.com/slack/vrtheory) and DM me there. I'll try to get back to you as soon as possible.
 
+That means don't be afraid to change something I've written. Nobody owns this code.  Code is discovered. [0] And code that does not fit for its purpose today is code that needs to change immediately, no matter how long it may have fit before. We don't write programs in the past.
+
 ### Rule #3: Be nice.
 
 I have one "don't" rule, one place I am strict: don't intentionally make anyone else feel bad, and apologize if you unintentionally do so.
 
 ## OK! Have fun!
+
+### Footnotes
+
+[0] In the metaphysical sense. I have to maintain a legal ownership to make sure nobody steals it away from us. That's the point of the GPL license and the concept of [copyleft](https://www.gnu.org/licenses/copyleft.en.html).
