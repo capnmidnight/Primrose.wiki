@@ -30,4 +30,4 @@ I have one "don't" rule, one place I am strict: don't intentionally make anyone 
 
 ### Footnotes
 
-[0] In the metaphysical sense. I have to maintain a legal ownership to make sure nobody steals it away from us. That's the point of the GPL license and the concept of [copyleft](https://www.gnu.org/licenses/copyleft.en.html).
+[0] In the metaphysical sense. We have to maintain a legal ownership to make sure nobody steals it away from us. That's the point of the GPL license and the concept of [copyleft](https://www.gnu.org/licenses/copyleft.en.html).
