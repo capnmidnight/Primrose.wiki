@@ -1,0 +1,27 @@
+# Welcome to Primrose
+
+Thanks for stopping by. My name is Sean McBeth and I started Primrose July 2014 just because I love programming and thought VR was neat. It grew and people started asking me how I was doing things that they wanted to do, so January 2015 I made it into a framework that would hopefully help people make VR apps for themselves. VR is exciting and lots of people want to get involved, but it's also hard. I thought I could make it less hard for people, maybe even easy.
+
+We at NotionTheory hope to make Primrose into a project where anyone can feel comfortable getting their feet wet in programming. We believe that Virtual Reality is going to change the world for the better, and we want to be a part in making that change. That change starts with us making sure we're open to helping others wherever necessary.
+
+## "Rules"
+
+For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are going to help guide you to do well."
+
+### Rule #1: Don't be afraid of being "incorrect".
+
+I'm not going to berate you for doing things "wrong". I hated that sentiment when I was a beginner 20 years ago and I don't want to repeat it here. If everything goes well, anything that is technically "wrong", you will learn organically why you might want to do it "right". If I can't convince you, then it probably isn't "right".
+
+When you're using Git, nothing is ever truly broken. Code style is a trivial issue and I'm not a picky person. Bugs exist in everyone's code. I can fix anything you break, so don't worry about breaking anything. It's inconvenient, but not the end of the world. You never know who is going to be able to help you get around an issue, so optimize for action.
+
+### Rule #2: Don't assume I'm "correct".
+
+If you assume I'm always right, you'll assume you're wrong if you don't understand something I've written. I'm just the guy who started this project, who has spent the most time on it. That doesn't make me a god. There are lots of places where I was just guessing. And by "lots", I mean "most".
+
+If anything at anytime is confusing or seems inconsistent, you're probably right. I'm here to help you learn, so don't be afraid to ask me questions, anywhere you feel most comfortable. You can ask in an issue here. You can [email me](mailto:sean@notiontheory.com). You can [DM me on Twitter](https://twitter.com/Sean_McBeth). You can [join the VR Theory Slack group](https://slofile.com/slack/vrtheory) and DM me there. I'll try to get back to you as soon as possible.
+
+### Rule #3: Be nice.
+
+I have one "don't" rule, one place I am strict: don't intentionally make anyone else feel bad, and apologize if you unintentionally do so.
+
+## OK! Have fun!
