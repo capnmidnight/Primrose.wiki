@@ -18,7 +18,7 @@ When you're using Git, nothing is ever truly broken. Code style is a trivial iss
 
 If you assume I'm always right, you'll assume you're wrong if you don't understand something I've written. I'm just the guy who started this project, who has spent the most time on it. That doesn't make me a god. There are lots of places where I was just guessing. And by "lots", I mean "most".
 
-If anything at anytime is confusing or seems inconsistent, you're probably right. I'm here to help you learn, so don't be afraid to ask me questions, anywhere you feel most comfortable. You can ask in an issue here. You can [email me](mailto:sean@notiontheory.com). You can [DM me on Twitter](https://twitter.com/Sean_McBeth). You can [join the VR Theory Slack group](https://slofile.com/slack/vrtheory) and DM me there. I'll try to get back to you as soon as possible.
+If anything at anytime is confusing or seems inconsistent, you're probably right. I'm here to help you learn, so don't be afraid to ask me questions, anywhere you feel most comfortable. You can ask in an issue here. You can [email me](mailto:sean@notiontheory.com). You can [DM me on Twitter](https://twitter.com/Sean_McBeth). You can [join the VR Theory Slack group](https://slofile.com/slack/vrtheory) and DM me there. You could even conceivably [make an anonymous paste on PasteBin](http://pastebin.com/) and convince a friend to send it to me. I'll try to get back to you as soon as possible.
 
 That means don't be afraid to change something I've written. Nobody owns this code.  Code is discovered. [0] And code that does not fit for its purpose today is code that needs to change immediately, no matter how long it may have fit before. We don't write programs in the past.
 
