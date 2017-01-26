@@ -47,6 +47,8 @@ I have one "don't" rule, one place I am strict: don't intentionally make anyone 
 
 ## OK! Have fun!
 
+At this point, you are probably bored of reading and want to get to work. If this is your first time working on a programming project, please read the instructions on [[Getting Set Up]]. Once you have cloned the repository (a phrase that will make sense once you're set up) and installed all the necessary tools, please next read [[Working on Primrose]].
+
 ### Footnotes
 
 [0] In the metaphysical sense. We have to maintain a legal ownership to make sure nobody steals it away from us. That's the point of the GPL license and the concept of [copyleft](https://www.gnu.org/licenses/copyleft.en.html).
