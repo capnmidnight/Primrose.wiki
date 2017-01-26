@@ -1,5 +1,3 @@
-# Welcome to Primrose
-
 My name is Sean McBeth and I started Primrose July 2014 just because I love programming and thought VR was neat. It grew and people started asking me how I was doing things that they wanted to do, so January 2015 I made it into a framework that would hopefully help people make VR apps for themselves. VR is exciting and lots of people want to get involved in this growing movement, but it's also hard to build things. I thought I could make it less hard for people, maybe even easy.
 
 We at NotionTheory hope to make Primrose into a project where anyone can feel comfortable getting their feet wet in programming. We believe that Virtual Reality is going to change the world for the better, and we want to be a part in making that change. That change starts with us making sure we're open to helping others wherever necessary.
