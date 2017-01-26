@@ -8,14 +8,19 @@ We at NotionTheory hope to make Primrose into a project where anyone can feel co
 
 Virtual Reality can be a difficult affair. There is a lot of 3D graphics programming and applied mathematics involved. But that is really only a small part of the total project. So we want to show that any person of any skill level, of any area of focus, can make a contribution to open source software.
 
+### First Timers
 To that end, we're trying to keep a collection of very simple, one-line-of-code tasks in the [Issues List](https://github.com/NotionTheory/Primrose/issues) that are meant for beginners to use to get used to getting the project set up, making changes, using Git, and submitting pull requests. Look for the `first-timers-only` label.
 
+### Beginners
 We'll also be trying to keep a collection of easier tasks that have more changes necessary, but where the direction is very clear on what needs to be done. These will be marked with the `easy` tag. If you already know how to use Git and submit pull requests, but don't feel you are strong at JavaScript, this would be a good place to start looking. Again, please leave the `first-timers-only` tasks to the people who need the practice.
 
+### Novices
 After the `easy` issues are the `medium` issues. These are basically tasks that I know how to implement, but I haven't sat down and figured out all the details. They'll probably take one or more days to complete. Intermediate people will probably have to ask questions on what the issue means and how to implement the changes. The comments in the Issue are a great place to do that. We will strive to break those tasks down into several `easy` tasks as we have time to review each of them, but if you feel up to the task, by all means jump in.
 
+### Advanced
 Any tasks that we haven't even started figuring out, but know that it will take at least a week, or longer, to complete is a `hard` task. These should first be broken down into `medium` tasks by conducting research into options that are available, how they might fit into Primrose, and how the work should be scheduled to make sure the change is performed successfully without being a major disruption to everyone else. Usually a very experienced developer would be doing that break down, but again, anything is up for grabs.
 
+### Other
 And the tasks won't be only VR or 3D or math programming. There's lots to do, even if you might not feel comfortable getting into the advanced stuff right away or want to take more time to learn. There are a lot of changes that will need to be made to the website itself, things like fixing the layout of the documentation site, or making the documentation easier to read, or creating a video tutorial section, or a user showcase section. Every project is always in need of graphic design, 3D modeling, web development, demo development, testing, documentation, blogging and vlogging of your experience or whatever you build as you go.
 
 Everyone has some sort of experience to bring to bear on a project. Nobody is unimportant, and no one person's work is more important than another's.
