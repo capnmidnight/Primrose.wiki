@@ -29,13 +29,13 @@ Everyone has some sort of experience to bring to bear on a project. Nobody is un
 
 For 15 years I worked at companies with lots of rules. It was terrible, because most of them were arbitrary, like "you can't wear a skirt to work" (and I'm totally not afraid to admit that a kilt is a skirt). So when I say "rules", I don't mean, "things you can't do". I mean, "things that are meant to guide you to do well."
 
-### Rule #1: Don't be afraid of being "incorrect".
+### Rule #1: Be bold.
 
 I'm not going to berate you for doing things "wrong". I hated that sentiment when I was a beginner 20 years ago and I don't want to repeat it here. If everything goes well, anything that is technically "wrong", you will learn organically why you might want to do it "right". If I can't convince you, then it probably isn't "right".
 
 When you're using Git, nothing is ever truly broken. Code style is a trivial issue and I'm not a picky person. Bugs exist in everyone's code. I can fix anything you break, so don't worry about breaking anything. It's inconvenient, but not the end of the world. You never know who is going to be able to help you get around an issue, so optimize for action.
 
-### Rule #2: Don't assume I'm "correct".
+### Rule #2: Be confident.
 
 If you assume I'm always right, you'll assume you're wrong if you don't understand something I've written. I'm just the guy who started this project, who has spent the most time on it. That doesn't make me a god. There are lots of places where I was just guessing. And by "lots", I mean "most".
 
