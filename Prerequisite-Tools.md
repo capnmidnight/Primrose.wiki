@@ -2,7 +2,7 @@ When you are first learning to program, there are a lot of unfamiliar tools that
 
 The basic things we need are:
 
-* A in a comfortable spot with a good keyboard. If you are just working on the website or documentation or design, just about any computer will do. If you would like to use Primrose to do Virtual Reality, you'll need a [[VR-ready PC]].
+* A computer with a good keyboard in a comfortable spot. If you are just working on the website or documentation or design, just about any computer will do. If you would like to use Primrose to do Virtual Reality, you'll need a [[VR-ready PC]].
 * [A command line interface (CLI)](#command-line-interface-cli). This is a program that runs on your computer that makes it possible to combine lots of different commands to control your computer. We also describe some of the options available for.
   * [macOS](#cli-on-macos)
   * [Linux](#cli-on-linux)
@@ -36,7 +36,9 @@ By default, Git uses a command line interface. But it's commands are somewhat ar
 
 There are a few options available:
 
-* [GitHub Desktop](https://desktop.github.com/). Available on Windows and macOS.
+* [GitHub Desktop](https://desktop.github.com/). Available on Windows and macOS. GitHub Desktop is really easy to setup, works really well with GitHub, and has a great, minimalist design. It also integrates with GitHub to streamline creating Pull Requests. I used to use GitHub Desktop a lot and still recommend it for beginners.
+* [Axosoft GitKraken](https://www.gitkraken.com/). It has a similar interface to GitHub Desktop, but with more advanced features like a better DIFF view and access to more Git commands.
+* [Atlassian SourceTree](https://www.sourcetreeapp.com/). SourceTree works with a few different types of version control systems, including Git and Mercurial. It has a lot of features, but the interface isn't as clean and concise as the others.
 
 ## Plain text editor
 /WIP/
