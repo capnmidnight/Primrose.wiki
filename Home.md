@@ -18,7 +18,7 @@ Even if you're experienced, you may still want to skim the `beginners` documents
 ## First Timers
 If this is your first time here and you're interested in becoming a contributor, please check out [[Welcome to Primrose]].
 
-If you are looking for information on how to get started working on open source, JavaScript projects like Primrose, check out [[Getting Set Up]].
+If you are looking for information on how to get started working on open source, JavaScript projects like Primrose, check out the [[Prerequisite Tools]].
 
 ## Beginners
 If you've gotten past the first-time setup, you probably want to know about [[Working on Primrose]].
