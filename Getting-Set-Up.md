@@ -2,7 +2,7 @@ When you are first learning to program, there are a lot of unfamiliar tools that
 
 The basic things we need are:
 
-* A in a comfortable spot with a good keyboard.
+* A in a comfortable spot with a good keyboard. If you are just working on the website or documentation or design, just about any computer will do. If you would like to use Primrose to do Virtual Reality, you'll need a [[VR-ready PC]].
 * [A command line interface (CLI)](#command-line-interface-cli). This is a program that runs on your computer that makes it possible to combine lots of different commands to control your computer. We also describe some of the options available for.
   * [macOS](#cli-on-macos)
   * [Linux](#cli-on-linux)
@@ -32,7 +32,11 @@ GitHub is a service that hosts Git repositories. Git is a [version control syste
 There are lots of different version control systems in the world, but Git is one of the best, and GitHub only works with Git.
 
 ## Git GUI
-/WIP/
+By default, Git uses a command line interface. But it's commands are somewhat arcane. There are a lot of them as well, and they can be difficult to remember. A "Git GUI" is an application that runs on your computer that provides a graphical user interface to using Git on your projects. It makes finding the different commands easier and it guides us through fulfilling the requirements of those commands.
+
+There are a few options available:
+
+* [GitHub Desktop](https://desktop.github.com/). Available on Windows and macOS.
 
 ## Plain text editor
 /WIP/
