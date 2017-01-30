@@ -10,13 +10,20 @@ The basic things we need are:
 ## Command Line Interface (CLI)
 
 ### Windows
+<WIP>
 
 ### macOS
+<WIP>
 
 ### Linux
+<WIP>
 
 ## GitHub account
+<WIP>
 
 ## Git GUI
+<WIP>
 
 ## Plain text editor
+<WIP>
+
