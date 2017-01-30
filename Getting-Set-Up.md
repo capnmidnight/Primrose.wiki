@@ -3,7 +3,7 @@ When you are first learning to program, there are a lot of unfamiliar tools that
 The basic things we need are:
 
 * [A command line interface (CLI)](#command-line-interface-cli). This is a program that runs on your computer that makes it possible to combine lots of different commands to control your computer.
-* [A GitHub account](#github-account). If you haven't already joined yet, [it's free to join](https://github.com/join).
+* [A GitHub account](#github-account).
 * [A graphical user interface (GUI) for using Git](#git-gui). Git on its own is difficult to use. 
 * [A plain text editor](#plain-text-editor). Word processors like MS Word have to store extra information about page layout and formatting that will cause errors in the other programs we will use.
 
@@ -27,6 +27,8 @@ Finally, there is [CMD.exe](https://en.wikipedia.org/wiki/Cmd.exe). CMD.exe is n
 If you're on Linux, I suspect you are a not a beginner and probably already have a personal preference for your CLI. If that is not the case, Xterm is a very popular terminal emulator, with BASH as the shell being the default for most distributions.
 
 ## GitHub account
+If you haven't already joined yet, [it's free to join](https://github.com/join).
+
 /WIP/
 
 ## Git GUI
