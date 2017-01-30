@@ -12,6 +12,8 @@ The basic things we need are:
 
 ## Command Line Interface (CLI)
 
+![Command Line Interface (CLI)](https://upload.wikimedia.org/wikipedia/commons/2/29/Linux_command-line._Bash._GNOME_Terminal._screenshot.png)
+
 A [command line interface](https://en.wikipedia.org/wiki/Command-line_interface) is a simple interface for entering text-based commands that your computer will interpret and use to run different programs.
 
 ### CLI on Windows
@@ -27,7 +29,7 @@ Finally, there is [CMD.exe](https://en.wikipedia.org/wiki/Cmd.exe). CMD.exe is n
 /WIP/
 
 ### CLI on Linux
-If you're on Linux, I suspect you are a not a beginner and probably already have a personal preference for your CLI. If that is not the case, Xterm is a very popular terminal emulator, with BASH as the shell being the default for most distributions.
+If you're on Linux, I suspect you are a not a beginner and probably already have a personal preference for your CLI. If that is not the case, [Xterm](https://en.wikipedia.org/wiki/Xterm) is a very popular terminal emulator, with BASH as the shell being the default for most distributions.
 
 ## GitHub account
 If you haven't already joined yet, [it's free to join](https://github.com/join).
