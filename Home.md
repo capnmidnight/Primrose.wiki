@@ -7,7 +7,13 @@ We'll be marking issues and documents with labels. Issues will be marked as:
 * `medium`: These are real issues that need to be addressed, not just practice issues, where we know that the implementation is straight forward, but it's more effort than the `easy` issues that are only a few lines of code. The purpose of the task will be clearly described, and a suggested path for implementation the change will be described, but the step-by-step process of implementing the change will be left to the developer taking on the task.
 * `hard`. These are also real issues, but we don't yet know what the implementation will be, as we haven't researched the issue yet. `hard` issues are somewhat like TODO items for researching the issue and breaking it down into a series of `medium` issues.
 
-Documents will similarly be marked `first-timers` for anyone just opening a source code editor for the first time, `beginners` for anyone who is a little familiar with the steps of writing code but is still in the process of learning programming, and `experienced` for everyone else. Even if you're experienced, you may still want to skim the `beginners` documents, just to make sure we're all on the same page regarding setup.
+Documents will similarly be marked:
+
+* `first-timers` for anyone just opening a source code editor for the first time, 
+* `beginners` for anyone who is a little familiar with the steps of writing code but is still in the process of learning programming, and 
+* `experienced` for everyone else. 
+
+Even if you're experienced, you may still want to skim the `beginners` documents, just to make sure we're all on the same page regarding setup.
 
 ## First Timers
 If this is your first time here and you're interested in becoming a contributor, please check out [[Welcome to Primrose]].
