@@ -21,7 +21,7 @@ If this is your first time here and you're interested in becoming a contributor,
 If you are looking for information on how to get started working on open source, JavaScript projects like Primrose, check out [[Getting Set Up]].
 
 ## Beginners
-If you know what you're doing with programming, you probably want to know about [[Working on Primrose]].
+If you've gotten past the first-time setup, you probably want to know about [[Working on Primrose]].
 
 ## Experienced
 Finally, if you're confident with your tools and are just looking to jump into the deep end, look at the [[Project Structure]] for help in figuring out how all the pieces fit together, and the [[Project Road Map]] to get an idea of where things are going.
