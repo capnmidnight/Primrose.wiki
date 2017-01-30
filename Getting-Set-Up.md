@@ -21,17 +21,17 @@ There is also [PowerShell](https://en.wikipedia.org/wiki/PowerShell). We don't r
 Finally, there is [CMD.exe](https://en.wikipedia.org/wiki/Cmd.exe). CMD.exe is not very good. It's significantly different from BASH and PowerShell. It's old. It doesn't work very well. It doesn't get a lot of support. The only good thing about it is that it's available on every Windows system everywhere. Try to avoid it.
 
 ### macOS
-<WIP>
+/WIP/
 
 ### Linux
 If you're on Linux, I suspect you are a not a beginner and probably already have a personal preference for your CLI. If that is not the case, Xterm is a very popular terminal emulator, with BASH as the shell being the default for most distributions.
 
 ## GitHub account
-<WIP>
+/WIP/
 
 ## Git GUI
-<WIP>
+/WIP/
 
 ## Plain text editor
-<WIP>
+/WIP/
 
