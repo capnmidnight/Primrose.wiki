@@ -157,7 +157,31 @@ starting:  explorer http://localhost/Primrose/
 
 This whole process may take up to a minute to run when you first start it. Subsequent changes don't have to run the full script, so it won't take a whole minute between changes to run the script. On the first run, once your browser opens, you're ready to start working.
 
+NOTE: if you already have a webserver or other process running that is listening on port 80, then you will see an error message:
+
+````command-line
+events.js:160
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE :::80
+    at Object.exports._errnoException (util.js:1022:11)
+    at exports._exceptionWithHostPort (util.js:1045:20)
+    at Server._listen2 (net.js:1262:14)
+    at listen (net.js:1298:10)
+    at Server.listen (net.js:1376:9)
+    at module.exports (C:\Users\sean\Documents\VR\Primrose\node_modules\notion-node\index.js:59:15)
+    at Gulp.gulp.task (C:\Users\sean\Documents\VR\Primrose\gulpfile.js:125:53)
+    at module.exports (C:\Users\sean\Documents\VR\Primrose\node_modules\orchestrator\lib\runTask.js:34:7)
+    at Gulp.Orchestrator._runTask (C:\Users\sean\Documents\VR\Primrose\node_modules\orchestrator\index.js:273:3)
+    at Gulp.Orchestrator._runStep (C:\Users\sean\Documents\VR\Primrose\node_modules\orchestrator\index.js:214:10)
+````
+
+The Gulp process will exit and you won't be able to run the DEV build. Your options are to shut down that other webserver that is listening on port 80, modify the `gulpfile.js` to add a `port` option to the call to `startServer`, or run `gulp debug`, then `gulp js` separately and use your own webserver to view the files.
+
 ### Making a change
+
+Start by checking [the Issues List](../issues)
 
 ### Making a commit
 
