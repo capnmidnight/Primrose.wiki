@@ -244,3 +244,9 @@ Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! 
 Finally, [follow these instructions](https://help.github.com/articles/creating-a-pull-request/) to be able to send us a Pull Request. We'll review it and help you get it ready for merging into the mainline of the project. If there is anything missing or if there is anything that needs changed, you should be able to make the commits on your repository and they will be added to the pull request when you push them to GitHub.
 
 We aren't super picky about branches. You can make a branch if it helps you keep your work organized, but it's not required by us.
+
+## And that's "all" there is to it!
+
+It might seem like a lot now, but once you've done it a few times, you'll get the hang of it. Refer back to this document as many times as you need. Ask questions if you need, [[anywhere you feel comfortable|Contact Us]]. We're here to help you learn.
+
+From here, you probably want to read [[Project Structure]] page to get familiar with how the Primrose project is laid out, then the [[Project Roadmap]] page to see the general direction in which everything is going.
