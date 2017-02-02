@@ -18,7 +18,7 @@ Even if you're experienced, you may still want to skim the `beginners` documents
 ## First Timers
 If this is your first time here and you're interested in becoming a contributor, please check out [[Welcome to Primrose]].
 
-If you are looking for information on how to get started working on open source, JavaScript projects like Primrose, check out the [[Prerequisite Tools]]. After that, read [[Working on Primrose]] to help get setup on using and working on Primrose. Then, find one issue in [the Issue's list for first-timers-only](https://github.com/NotionTheory/Primrose/issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only), complete it, [[Submit a Pull Request]], and officially graduate to Beginner!
+If you are looking for information on how to get started working on open source, JavaScript projects like Primrose, check out the [[Prerequisite Tools]]. After that, read [[Working on Primrose]] to help get setup on using and working on Primrose. Then, find one issue in [the Issue's list for first-timers-only](https://github.com/NotionTheory/Primrose/issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only), complete it, [Submit a Pull Request](https://github.com/NotionTheory/Primrose/wiki/Working-on-Primrose#making-a-pull-request), and officially graduate to Beginner!
 
 ## Beginners
 People who have already used Git, installed a text editor, and written a small amount of code probably want to jump straight to [[Working on Primrose]]. [There are a number of issues marked `easy`](https://github.com/NotionTheory/Primrose/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy) waiting for you to get to work.
