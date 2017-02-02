@@ -34,19 +34,25 @@ Don't forget to follow [Step #2: Create a local clone of your fork](https://help
 
 ### Install Dependencies
 
-After you've cloned Primrose to your PC, use your command-line interface to CD into the Primrose directory. From there, run the command;
+After you've cloned Primrose to your PC, use your command-line interface to CD into the Primrose directory. From there, run the command:
 
-`npm install`
+````command-line
+$ npm install
+````
 
 If you see the error message:
 
-`bash: npm: command not found`
+````command-line
+$ npm install
+bash: npm: command not found
+````
 
 Then you need to return to the step to [install Node.js](#install-nodejs).
 
-If everything works as expected, you should see a printout like:
+If everything worked as expected, you should see a printout like:
 
-````
+````command-line
+$ npm install
 ...
 | +-- rollup-plugin-replace@1.1.1
 | | +-- magic-string@0.15.2
