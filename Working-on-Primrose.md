@@ -231,7 +231,7 @@ At this point, we can reload the page and see if the desired result has taken pl
 
 ### Making a commit
 
-If you're using GitHub Desktop, [follow these instructions](https://help.github.com/desktop/guides/contributing/committing-and-reviewing-changes-to-your-project/).
+If you're using GitHub Desktop, [follow these instructions](https://help.github.com/desktop/guides/contributing/committing-and-reviewing-changes-to-your-project/). Whatever your Git GUI might be, it should have similar instructions on their website.
 
 If you're using the Git CLI, [follow these instructions](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html#edit-a-file).
 
@@ -240,3 +240,7 @@ When you make a commit that is related to an Issue, don't forget to add the Issu
 Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! We'd like to give you credit for the work you do, and that's where it goes. Just add your name and your GitHub handle at the end of the document. If you'd like to become a long-term contributor to Primrose, please email me at [sean@notiontheory.com](mailto:sean@notiontheory.com?Subject=Joining Primrose] and tell me a bit about your background and what you're hoping to learn from working on open source software. We can chat about how we can make Primrose fit those goals for you.
 
 ### Making a Pull Request
+
+Finally, [follow these instructions](https://help.github.com/articles/creating-a-pull-request/) to be able to send us a Pull Request. We'll review it and help you get it ready for merging into the mainline of the project. If there is anything missing or if there is anything that needs changed, you should be able to make the commits on your repository and they will be added to the pull request when you push them to GitHub.
+
+We aren't super picky about branches. You can make a branch if it helps you keep your work organized, but it's not required by us.
