@@ -5,6 +5,7 @@ There is a one-time setup of a few things that have to be installed:
 * [Install Node.js](#install-nodejs).
 * [Fork the Primrose repository](#fork-primrose).
 * [Run `npm install` to install Primrose's dependencies](#install-dependencies).
+* [Install Gulp](#install-gulp)
 
 From there, doing work on Primrose follows a few steps:
 
@@ -20,7 +21,7 @@ From there, doing work on Primrose follows a few steps:
 As the [Node.js website](https://nodejs.org) explains:
 > Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine... Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world
 
-There are a lot of scripts that have to be run to take Primrose's source code and prepare it for running in the browser. Primrose code starts out as [ECMAScript v6 (ES6)](http://es6-features.org/) code, which is the current latest-and-greatest version of JavaScript, but ES6 isn't fully supported by all browsers yet. So, we have to convert it to ES5--which is nearly ubiquitous--using a tool called [Babel](https://babeljs.io/). Those scripts then get bundled up into a single script file using [Rollup](http://rollupjs.org). The build scripts also build the documentation site, which uses [Pug](https://pugjs.org) for HTML templating and [Stylus](http://stylus-lang.com) for style sheets.
+There are a lot of scripts that have to be run to take Primrose's source code and prepare it for running in the browser. We use [Gulp](http://gulpjs.com/) as our task runner. Primrose code starts out as [ECMAScript v6 (ES6)](http://es6-features.org/) code, which is the current latest-and-greatest version of JavaScript, but ES6 isn't fully supported by all browsers yet. So, we have to convert it to ES5--which is nearly ubiquitous--using a tool called [Babel](https://babeljs.io/). Those scripts then get bundled up into a single script file using [Rollup](http://rollupjs.org). The build scripts also build the documentation site, which uses [Pug](https://pugjs.org) for HTML templating and [Stylus](http://stylus-lang.com) for style sheets.
 
 You don't have to use Node.js for your projects that use Primrose--though you may want to consider it, as there are a plethora of libraries available in NPM (Node Package Manager) that you could use in your project. Primrose is a client-side framework only, meaning all of its code runs in your users' browsers. We just need it to be able to hack on Primrose. 
 
@@ -63,10 +64,98 @@ $ npm install
 `-- three@0.84.0
 ````
 
+### Install Gulp
+
+Finally, the Gulp command needs to be installed as a "global" package, which should look something like this:
+
+````bash
+$ npm install --global gulp-cli
+...
+  `-- yargs@3.32.0
+    +-- cliui@3.2.0
+    | `-- wrap-ansi@2.1.0
+    `-- string-width@1.0.2
+      +-- code-point-at@1.1.0
+      `-- is-fullwidth-code-point@1.0.0
+        `-- number-is-nan@1.0.1
+````
 
 ## Working on Primrose
 
+Now that the development environment is setup, you can work on making changes to Primrose.
+
 ### Run the DEV build script
+
+Everything is setup to run off of the default Gulp script. All you have to do is type `gulp` in your CLI and you should see a printout running through all of the tasks necessary to build the full Primrose site from scratch:
+
+````command-line
+$ gulp
+[13:09:35] Using gulpfile ~\Documents\VR\test\Primrose\gulpfile.js
+[13:09:35] Starting 'PrimroseWithDoc:umd:js:beautify'...
+[13:09:35] Starting 'preloader:js:beautify'...
+[13:09:35] Starting 'preloader:js:debug'...
+[13:09:35] Starting 'Primrose:html:debug'...
+[13:09:35] Starting 'Primrose:css:build:debug'...
+Writing preloader.js
+[13:09:36] Finished 'preloader:js:debug' after 320 ms
+[13:09:36] Starting 'watch:preloader:js:debug:only'...
+preloader:js:debug:only watching [ 'C:\\Users\\sean\\Documents\\VR\\test\\Primrose\\preloader\\**\\*' ]
+[13:09:36] Finished 'watch:preloader:js:debug:only' after 12 ms
+[13:09:36] Finished 'preloader:js:beautify' after 613 ms
+[13:09:36] Finished 'Primrose:css:build:debug' after 1 s
+[13:09:36] Starting 'watch:Primrose:css:build:debug'...
+Primrose:css:build:debug watching [ '*.styl', 'doc/**/*.styl' ]
+[13:09:36] Finished 'watch:Primrose:css:build:debug' after 29 ms
+[13:09:36] Starting 'css'...
+[13:09:36] Finished 'css' after 28 μs
+[13:09:38] Finished 'PrimroseWithDoc:umd:js:beautify' after 2.62 s
+[13:09:38] Starting 'format'...
+[13:09:38] Finished 'format' after 4.23 μs
+[13:09:38] Starting 'PrimroseWithDoc:umd:js:debug'...
+[13:09:39] Finished 'Primrose:html:debug' after 3.33 s
+[13:09:39] Starting 'watch:Primrose:html:debug'...
+Primrose:html:debug watching [ '*.pug', 'doc/**/*.pug', 'templates/**/*.pug' ]
+[13:09:39] Finished 'watch:Primrose:html:debug' after 143 ms
+[13:09:39] Starting 'html'...
+[13:09:39] Finished 'html' after 1.51 μs
+Writing PrimroseWithDoc.js
+[13:09:47] Finished 'PrimroseWithDoc:umd:js:debug' after 9.14 s
+[13:09:47] Starting 'PrimroseWithDoc:umd:js:post:debug'...
+[13:09:47] Finished 'PrimroseWithDoc:umd:js:post:debug' after 126 ms
+[13:09:47] Starting 'watch:PrimroseWithDoc:umd:js:post:debug'...
+PrimroseWithDoc:umd:js:post:debug watching [ 'C:\\Users\\sean\\Documents\\VR\\test\\Primrose\\src\\**\\*' ]
+[13:09:47] Finished 'watch:PrimroseWithDoc:umd:js:post:debug' after 170 ms
+[13:09:47] Starting 'js'...
+[13:09:47] Finished 'js' after 1.51 μs
+[13:09:47] Starting 'default'...
+Mode is dev
+Serving from directory ..
+Listening on port 80
+starting insecure server
+starting:  explorer http://localhost/Primrose/
+[13:09:47] Finished 'default' after 10 ms
+````
+
+Some of the things happening here:
+
+* `[13:09:35] Starting 'PrimroseWithDoc:umd:js:beautify'...`: the JavaScript code gets ran through a process to make sure the formatting is consistent and readable.
+* `[13:09:35] Starting 'preloader:js:debug'...`: this task translates the code for the [[Preloader]] script from ES6 JavaScript into ES5, and bundles it into a single file.
+* `[13:09:35] Starting 'Primrose:html:debug'...`: this task translates the Pug templates into HTML files.
+* `[13:09:35] Starting 'Primrose:css:build:debug'...`: this task translates the Stylus templates into CSS files.
+Writing preloader.js
+* `[13:09:36] Starting 'watch:preloader:js:debug:only'...`: You'll see a number of these tasks that are previous tasks with the prefix "watch:" on the front of them. These tasks watch for changes in files related to those tasks, then trigger those tasks to run again.
+* `[13:09:38] Starting 'PrimroseWithDoc:umd:js:debug'...`: this task translates the code for the Primrose itself from ES6 JavaScript into ES5, and bundles it into a single file.
+* `[13:09:47] Starting 'PrimroseWithDoc:umd:js:post:debug'...`: this task strips the [[Pliny Documentation]] commands out of the bundled source.
+* ````
+[13:09:47] Starting 'default'...
+Mode is dev
+Serving from directory ..
+Listening on port 80
+starting insecure server
+starting:  explorer http://localhost/Primrose/
+````: this is the development web server starting. It will automatically start a server listening on port 80 on your machine, and open your browser to view the page.
+
+This whole process may take up to a minute to run when you first start it. Subsequent changes don't have to run the full script, so it won't take a whole minute between changes to run the script. On the first run, once your browser opens, you're ready to start working.
 
 ### Making a change
 
