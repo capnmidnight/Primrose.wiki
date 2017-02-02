@@ -181,7 +181,7 @@ The Gulp process will exit and you won't be able to run the DEV build. Your opti
 
 ### Making a change
 
-Start by checking [the Issues List](../issues)
+Start by checking [the Issues List](../issues) for an issue that looks interesting to you. There are [issues for `first-timers-only`](../issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only), and there are [`easy` issues for beginners](../issues?q=is%3Aissue+is%3Aopen+label%3Aeasy). There are also Medium and Hard issues, but I'll assume you wouldn't be reading this document if you were ready to tackle those tasks. Choose the difficultly level that is appropriate for you: if you've never made a Git commit and/or Pull Request before, pick one of the `first-timers-only` tasks. Otherwise, leave those for others to practice on and go straight to `easy`.
 
 ### Making a commit
 
