@@ -183,6 +183,52 @@ The Gulp process will exit and you won't be able to run the DEV build. Your opti
 
 Start by checking [the Issues List](../issues) for an issue that looks interesting to you. There are [issues for `first-timers-only`](../issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only), and there are [`easy` issues for beginners](../issues?q=is%3Aissue+is%3Aopen+label%3Aeasy). There are also Medium and Hard issues, but I'll assume you wouldn't be reading this document if you were ready to tackle those tasks. Choose the difficultly level that is appropriate for you: if you've never made a Git commit and/or Pull Request before, pick one of the `first-timers-only` tasks. Otherwise, leave those for others to practice on and go straight to `easy`.
 
+Take, for example, [Issue #115](https://github.com/NotionTheory/Primrose/issues/115):
+> In order for the gaze cursor to work on mobile devices, the person implementing a script must set a configuration parameter named useGaze to the isMobile flag when setting up their BrowserEnvironment.
+>
+> All that needs to be done is to change the BrowserEnvironment's DEFAULTS object at the end of the file. It current has useGaze set to false. It should be set to isMobile. Also, look for the line import isiOS from "../flags/isiOS"; and add a line below it to import the isMobile flag from the same flags directory.
+
+As a `first-timer-only` issue, it lists out exactly which line in which file needs to be changed. Because this is a change to BrowserEnvironment, we can look at any of [the demos](https://www.primrosevr.com/doc/demos.html). In particular, [the "empty" demo](https://www.primrosevr.com/doc/empty) is usually pretty good for testing changes, as is [the "shadows" demo](https://www.primrosevr.com/doc/shadows) has a little more complexity to it. Always start a change by first looking at how the site currently behaves.
+
+In this case, the issue refers to a change that would only be visible on mobile devices. There are a couple of ways to test this, but the easiest way is to just use your phone over your local wifi network. You'll first have to find out your PC's IP address. 
+
+On Windows, [follow these instructions](http://www.wikihow.com/Find-Your-IP-Address-(Windows-7/8,-Windows-XP)).
+
+On macOS, [follow these instructions](http://www.wikihow.com/Find-Your-IP-Address-on-a-Mac).
+
+On Linux, [follow these instructions](http://www.wikihow.com/Check-the-IP-Address-in-Linux).
+
+Once you have your IP Address, you can type it into the internet browser on your phone, followed by a forward-slash, followed by "Primrose"--e.g. `http://192.168.0.1/Primrose`, and you should end up on the Primrose website, running off of your PC.
+
+This issue has already been fulfilled, but if it hadn't, when we viewed the "empty" demo, then there would be no Gaze Cursor when looking at the ground. The Gaze Cursor is a circular marker in the middle of the view that follows where the user is looking, with a count-down timer that spins around the cursor whenever the user looks at an object before triggering that object's `select` event.
+
+Now that you have verified the current behavior, you can make the change. In this case, it was to [change the value of the `useGaze` field in the `BrowserEnvironment.DEFAULTS` from `false` to `isMobile`](https://github.com/NotionTheory/Primrose/pull/116/files#diff-f973d0fc3478e2595172f00666f9ab80L1461).
+
+When you save the file, it will trigger the build script to run. It will start like this:
+
+````command-line
+[watch:PrimroseWithDoc:umd:js:post:debug] File src\Primrose\BrowserEnvironment.js was changed, running task PrimroseWith
+Doc:umd:js:post:debug...
+[14:09:40] Starting 'PrimroseWithDoc:umd:js:beautify'...
+[14:09:40] Starting 'preloader:js:beautify'...
+[14:09:41] Finished 'preloader:js:beautify' after 33 ms
+[14:09:41] Finished 'PrimroseWithDoc:umd:js:beautify' after 114 ms
+[14:09:41] Starting 'format'...
+[14:09:41] Finished 'format' after 2.42 μs
+[14:09:41] Starting 'PrimroseWithDoc:umd:js:debug'...
+````
+
+Depending on your system, the `PrimroseWithDoc:umd:js:debug` task could take anywhere from 3 to 10 seconds. You'll know it's complete when you see this:
+
+````command-line
+Writing PrimroseWithDoc.js
+[14:09:43] Finished 'PrimroseWithDoc:umd:js:debug' after 2.54 s
+[14:09:43] Starting 'PrimroseWithDoc:umd:js:post:debug'...
+[14:09:43] Finished 'PrimroseWithDoc:umd:js:post:debug' after 134 ms
+````
+
+At this point, we can reload the page and see if the desired result has taken place. In this case, we'd see that the Gaze Cursor is now active on our phone when we look at the ground plane.
+
 ### Making a commit
 
 ### Making a Pull Request
