@@ -237,7 +237,7 @@ If you're using the Git CLI, [follow these instructions](http://dont-be-afraid-t
 
 When you make a commit that is related to an Issue, don't forget to add the Issue name in the commit message some how. If you put "Issue #115" in your commit message somewhere (doesn't matter where), then GitHub will link your commit to the Issue ticket, making documentation of the change easier to follow.
 
-Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! We'd like to give you credit for the work you do, and that's where it goes. Just add your name and your GitHub handle at the end of the document. If you'd like to become a long-term contributor to Primrose, please email me at [sean@notiontheory.com](mailto:sean@notiontheory.com?Subject=Joining Primrose] and tell me a bit about your background and what you're hoping to learn from working on open source software. We can chat about how we can make Primrose fit those goals for you.
+Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! We'd like to give you credit for the work you do, and that's where it goes. Just add your name and your GitHub handle at the end of the document. If you'd like to become a long-term contributor to Primrose, please email me at [sean@notiontheory.com](mailto:sean@notiontheory.com?Subject=Joining Primrose) and tell me a bit about your background and what you're hoping to learn from working on open source software. We can chat about how we can make Primrose fit those goals for you.
 
 ### Making a Pull Request
 
