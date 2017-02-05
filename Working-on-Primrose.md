@@ -29,7 +29,7 @@ The build scripts for Primrose run on both v6 and v7 of Node.js. If you have no 
 
 ### Fork Primrose
 
-Got the [Primrose GitHub repository](https://github.com/NotionTheory/Primrose) while logged into your GitHub account and in the upper-right corner of the screen, click the `Fork` button. [GitHub has additional documentation](https://help.github.com/articles/fork-a-repo/) on how to do this.
+Go to the [Primrose GitHub repository](https://github.com/NotionTheory/Primrose) while logged into your GitHub account and in the upper-right corner of the screen, click the `Fork` button. [GitHub has additional documentation](https://help.github.com/articles/fork-a-repo/) on how to do this.
 
 Don't forget to follow [Step #2: Create a local clone of your fork](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork).
 
