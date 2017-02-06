@@ -1,5 +1,9 @@
 Welcome to the Primrose wiki!
 
+## Many Areas for Contribution
+
+There is a lot more to successfully building a project than just programming. If you add up all the effort that needs to go into any project, I suspect programming ends up less than 50% of the total. Clearly, the programming is necessary, just not sufficient, for getting the job done. What I think a lot of people miss is that some of the other non-programming tasks are also necessary. To that end, we've put together a document listing (not exhaustively, mind you!) [[the areas of study in which the project needs help|Areas for Contribution]].
+
 ## How Issues are Organized
 
 You'll see many tags on the issues in the [Issues List](../issues). The big ones to look out for are:
@@ -8,10 +12,6 @@ You'll see many tags on the issues in the [Issues List](../issues). The big ones
 * `easy`: Please leave these issues for beginners who have already gotten through the "first timer" process and now need practice writing real code. They will only be a few lines of code to complete the change, and the change will be completely described.
 * `medium`: These are real issues that need to be addressed, not just practice issues, where we know that the implementation is straight forward, but it's more effort than the `easy` issues that are only a few lines of code. The purpose of the task will be clearly described, and a suggested path for implementation the change will be described, but the step-by-step process of implementing the change will be left to the developer taking on the task.
 * `hard`. These are also real issues, but we don't yet know what the implementation will be, as we haven't researched the issue yet. `hard` issues are somewhat like TODO items for researching the issue and breaking it down into a series of `medium` issues.
-
-## Many Areas for Contribution
-
-There is a lot more to successfully building a project than just programming. If you add up all the effort that needs to go into any project, I suspect programming ends up less than 50% of the total. Clearly, the programming is necessary, just not sufficient, for getting the job done. What I think a lot of people miss is that some of the other non-programming tasks are also necessary. To that end, we've put together a document listing (not exhaustively, mind you!) [[the areas of study in which the project needs help|Areas for Contribution]].
 
 ## First Timers
 If this is your first time here and you're interested in becoming a contributor, please check out [[Welcome to Primrose]].
