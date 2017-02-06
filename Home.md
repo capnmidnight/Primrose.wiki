@@ -1,6 +1,8 @@
 Welcome to the Primrose wiki!
 
-We'll be marking issues and documents with labels. Issues will be marked as:
+## How Issues are Organized
+
+You'll see many tags on the issues in the [Issues List](../issues). The big ones to look out for are:
 
 * `first-timers-only`: Please leave these issues for people just getting started in programming and working with Git, they are simple things more focused on teaching the process of using the various tools. They are usually one-line-of-code changes, with that line completely described within the issue ticket. It will typically be changing a static value of some kind. 
 * `easy`: Please leave these issues for beginners who have already gotten through the "first timer" process and now need practice writing real code. They will only be a few lines of code to complete the change, and the change will be completely described.
