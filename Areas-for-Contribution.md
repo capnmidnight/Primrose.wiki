@@ -22,16 +22,16 @@
 
 ## Programming
 
-### Front-end
+### Framework
 
-#### VR
+### Demos
 
-#### Non-VR
+### UI Research
 
-### Back-end
+### Build process
 
-#### Build process
+### Multiplayer
 
-#### Multiplayer
+### Service Integration
 
-#### Service Integration
+### Live Programming Environment
