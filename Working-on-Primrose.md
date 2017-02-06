@@ -188,7 +188,7 @@ Take, for example, [Issue #115](https://github.com/NotionTheory/Primrose/issues/
 >
 > All that needs to be done is to change the BrowserEnvironment's DEFAULTS object at the end of the file. It current has useGaze set to false. It should be set to isMobile. Also, look for the line import isiOS from "../flags/isiOS"; and add a line below it to import the isMobile flag from the same flags directory.
 
-As a `first-timer-only` issue, it lists out exactly which line in which file needs to be changed. Because this is a change to BrowserEnvironment, we can look at any of [the demos](https://www.primrosevr.com/demos). In particular, [the "empty" demo](https://www.primrosevr.com/doc/empty) is usually pretty good for testing changes, as is [the "shadows" demo](https://www.primrosevr.com/doc/shadows) has a little more complexity to it. Always start a change by first looking at how the site currently behaves.
+As a `first-timer-only` issue, it lists out exactly which line in which file needs to be changed. Because this is a change to BrowserEnvironment, we can look at any of [the demos](https://www.primrosevr.com/demos). In particular, [the "empty" demo](https://www.primrosevr.com/demos/empty) is usually pretty good for testing changes, as is [the "shadows" demo](https://www.primrosevr.com/demos/shadows) has a little more complexity to it. Always start a change by first looking at how the site currently behaves.
 
 In this case, the issue refers to a change that would only be visible on mobile devices. There are a couple of ways to test this, but the easiest way is to just use your phone over your local wifi network. You'll first have to find out your PC's IP address. 
 
