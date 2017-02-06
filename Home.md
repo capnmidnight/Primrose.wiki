@@ -7,13 +7,9 @@ We'll be marking issues and documents with labels. Issues will be marked as:
 * `medium`: These are real issues that need to be addressed, not just practice issues, where we know that the implementation is straight forward, but it's more effort than the `easy` issues that are only a few lines of code. The purpose of the task will be clearly described, and a suggested path for implementation the change will be described, but the step-by-step process of implementing the change will be left to the developer taking on the task.
 * `hard`. These are also real issues, but we don't yet know what the implementation will be, as we haven't researched the issue yet. `hard` issues are somewhat like TODO items for researching the issue and breaking it down into a series of `medium` issues.
 
-Documents will similarly be marked:
+## Many Areas for Contribution
 
-* `first-timers` for anyone just opening a source code editor for the first time, 
-* `beginners` for anyone who is a little familiar with the steps of writing code but is still in the process of learning programming, and 
-* `experienced` for everyone else. 
-
-Even if you're experienced, you may still want to skim the `beginners` documents, just to make sure we're all on the same page regarding setup.
+There is a lot more to successfully building a project than just programming. If you add up all the effort that needs to go into any project, I suspect programming ends up less than 50% of the total. Clearly, the programming is necessary, just not sufficient, for getting the job done. What I think a lot of people miss is that some of the other non-programming tasks are also necessary. To that end, we've put together a document listing (not exhaustively, mind you!) [[the areas of study in which the project needs help|Areas for Contribution]].
 
 ## First Timers
 If this is your first time here and you're interested in becoming a contributor, please check out [[Welcome to Primrose]].
