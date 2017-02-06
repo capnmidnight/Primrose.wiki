@@ -1,6 +1,22 @@
 ## Community
 
+### Mentorship
+
+### Project Management
+
+### Boosterism
+
+### Fun
+
 ## Documentation
+
+### How Tos
+
+### Translation
+
+### Examples
+
+### Issues
 
 ## Design
 
