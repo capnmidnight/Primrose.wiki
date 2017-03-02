@@ -34,7 +34,7 @@ There are lots of different version control systems in the world, but Git is one
 Once you have your GitHub account set up, you'll want to follow the instructions for [Setting your email in Git](https://help.github.com/articles/setting-your-email-in-git/), as well as [Setting your username in Git](https://help.github.com/articles/setting-your-username-in-git/)
 
 ## Git GUI
-By default, Git uses a command line interface. But it's commands are somewhat arcane. There are a lot of them as well, and they can be difficult to remember. A "Git GUI" is an application that runs on your computer that provides a graphical user interface to using Git on your projects. It makes finding the different commands easier and it guides us through fulfilling the requirements of those commands.
+By default, Git uses a command line interface. But its commands are somewhat arcane. There are a lot of them as well, and they can be difficult to remember. A "Git GUI" is an application that runs on your computer that provides a graphical user interface to using Git on your projects. It makes finding the different commands easier and it guides us through fulfilling the requirements of those commands.
 
 There are a few options available:
 
