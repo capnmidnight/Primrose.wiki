@@ -130,7 +130,7 @@ PrimroseWithDoc:umd:js:post:debug watching [ 'C:\\Users\\sean\\Documents\\VR\\te
 [13:09:47] Starting 'default'...
 Mode is dev
 Serving from directory ..
-Listening on port 80
+Listening on port 8080
 starting insecure server
 starting:  explorer http://localhost/Primrose/
 [13:09:47] Finished 'default' after 10 ms
@@ -150,21 +150,21 @@ Writing preloader.js
 [13:09:47] Starting 'default'...
 Mode is dev
 Serving from directory ..
-Listening on port 80
+Listening on port 8080
 starting insecure server
 starting:  explorer http://localhost/Primrose/
-````: this is the development web server starting. It will automatically start a server listening on port 80 on your machine, and open your browser to view the page.
+````: this is the development web server starting. It will automatically start a server listening on port 8080 on your machine, and open your browser to view the page.
 
 This whole process may take up to a minute to run when you first start it. Subsequent changes don't have to run the full script, so it won't take a whole minute between changes to run the script. On the first run, once your browser opens, you're ready to start working.
 
-NOTE: if you already have a webserver or other process running that is listening on port 80, then you will see an error message:
+NOTE: if you already have a webserver or other process running that is listening on port 8080, then you will see an error message:
 
 ````command-line
 events.js:160
       throw er; // Unhandled 'error' event
       ^
 
-Error: listen EADDRINUSE :::80
+Error: listen EADDRINUSE :::8080
     at Object.exports._errnoException (util.js:1022:11)
     at exports._exceptionWithHostPort (util.js:1045:20)
     at Server._listen2 (net.js:1262:14)
@@ -177,7 +177,7 @@ Error: listen EADDRINUSE :::80
     at Gulp.Orchestrator._runStep (C:\Users\sean\Documents\VR\Primrose\node_modules\orchestrator\index.js:214:10)
 ````
 
-The Gulp process will exit and you won't be able to run the DEV build. Your options are to shut down that other webserver that is listening on port 80, modify the `gulpfile.js` to add a `port` option to the call to `startServer`, or run `gulp debug`, then `gulp js` separately and use your own webserver to view the files.
+The Gulp process will exit and you won't be able to run the DEV build. Your options are to shut down that other webserver that is listening on port 8080, modify the `gulpfile.js` to add a `port` option to the call to `startServer`, or run `gulp debug`, then `gulp js` separately and use your own webserver to view the files.
 
 ### Making a change
 
