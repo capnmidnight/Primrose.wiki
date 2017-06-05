@@ -1,13 +1,13 @@
 My name is Sean McBeth and I started Primrose July 2014 just because I love programming and thought VR was neat. It grew and people started asking me how I was doing things that they wanted to do, so January 2015 I made it into a framework that would hopefully help people make VR apps for themselves. VR is exciting and lots of people want to get involved in this growing movement, but it's also hard to build things. I thought I could make it less hard for people, maybe even easy.
 
-We at NotionTheory hope to make Primrose into a project where anyone can feel comfortable getting their feet wet in programming. We believe that Virtual Reality is going to change the world for the better, and we want to be a part in making that change. That change starts with us making sure we're open to helping others wherever necessary.
+We hope to make Primrose into a project where anyone can feel comfortable getting their feet wet in programming. We believe that Virtual Reality is going to change the world for the better, and we want to be a part in making that change. That change starts with us making sure we're open to helping others wherever necessary.
 
 ## Difficulty Level
 
 Virtual Reality can be a difficult affair. There is a lot of 3D graphics programming and applied mathematics involved. But that is really only a small part of the total project. So we want to show that any person of any skill level, of any area of focus, can make a contribution to open source software.
 
 ### First Timers
-To that end, we're trying to keep a collection of very simple, one-line-of-code tasks in the [Issues List](https://github.com/NotionTheory/Primrose/issues) that are meant for beginners to use to get used to getting the project set up, making changes, using Git, and submitting pull requests. Look for the `first-timers-only` label.
+To that end, we're trying to keep a collection of very simple, one-line-of-code tasks in the [Issues List](https://github.com/capnmidnight/Primrose/issues) that are meant for beginners to use to get used to getting the project set up, making changes, using Git, and submitting pull requests. Look for the `first-timers-only` label.
 
 ### Beginners
 We'll also be trying to keep a collection of easier tasks that have more changes necessary, but where the direction is very clear on what needs to be done. These will be marked with the `easy` tag. If you already know how to use Git and submit pull requests, but don't feel you are strong at JavaScript, this would be a good place to start looking. Again, please leave the `first-timers-only` tasks to the people who need the practice.
