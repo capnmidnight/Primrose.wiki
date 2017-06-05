@@ -29,7 +29,7 @@ The build scripts for Primrose run on both v6 and v7 of Node.js. If you have no 
 
 ### Fork Primrose
 
-Go to the [Primrose GitHub repository](https://github.com/NotionTheory/Primrose) while logged into your GitHub account and in the upper-right corner of the screen, click the `Fork` button. [GitHub has additional documentation](https://help.github.com/articles/fork-a-repo/) on how to do this.
+Go to the [Primrose GitHub repository](https://github.com/capnmidnight/Primrose) while logged into your GitHub account and in the upper-right corner of the screen, click the `Fork` button. [GitHub has additional documentation](https://help.github.com/articles/fork-a-repo/) on how to do this.
 
 Don't forget to follow [Step #2: Create a local clone of your fork](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork).
 
@@ -183,7 +183,7 @@ The Gulp process will exit and you won't be able to run the DEV build. Your opti
 
 Start by checking [the Issues List](../issues) for an issue that looks interesting to you. There are [issues for `first-timers-only`](../issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only), and there are [`easy` issues for beginners](../issues?q=is%3Aissue+is%3Aopen+label%3Aeasy). There are also Medium and Hard issues, but I'll assume you wouldn't be reading this document if you were ready to tackle those tasks. Choose the difficultly level that is appropriate for you: if you've never made a Git commit and/or Pull Request before, pick one of the `first-timers-only` tasks. Otherwise, leave those for others to practice on and go straight to `easy`.
 
-Take, for example, [Issue #115](https://github.com/NotionTheory/Primrose/issues/115):
+Take, for example, [Issue #115](https://github.com/capnmidnight/Primrose/issues/115):
 > In order for the gaze cursor to work on mobile devices, the person implementing a script must set a configuration parameter named useGaze to the isMobile flag when setting up their BrowserEnvironment.
 >
 > All that needs to be done is to change the BrowserEnvironment's DEFAULTS object at the end of the file. It current has useGaze set to false. It should be set to isMobile. Also, look for the line import isiOS from "../flags/isiOS"; and add a line below it to import the isMobile flag from the same flags directory.
@@ -202,7 +202,7 @@ Once you have your IP Address, you can type it into the internet browser on your
 
 This issue has already been fulfilled, but if it hadn't, when we viewed the "empty" demo, then there would be no Gaze Cursor when looking at the ground. The Gaze Cursor is a circular marker in the middle of the view that follows where the user is looking, with a count-down timer that spins around the cursor whenever the user looks at an object before triggering that object's `select` event.
 
-Now that you have verified the current behavior, you can make the change. In this case, it was to [change the value of the `useGaze` field in the `BrowserEnvironment.DEFAULTS` from `false` to `isMobile`](https://github.com/NotionTheory/Primrose/pull/116/files#diff-f973d0fc3478e2595172f00666f9ab80L1461).
+Now that you have verified the current behavior, you can make the change. In this case, it was to [change the value of the `useGaze` field in the `BrowserEnvironment.DEFAULTS` from `false` to `isMobile`](https://github.com/capnmidnight/Primrose/pull/116/files#diff-f973d0fc3478e2595172f00666f9ab80L1461).
 
 When you save the file, it will trigger the build script to run. It will start like this:
 
@@ -237,7 +237,7 @@ If you're using the Git CLI, [follow these instructions](http://dont-be-afraid-t
 
 When you make a commit that is related to an Issue, don't forget to add the Issue name in the commit message some how. If you put "Issue #115" in your commit message somewhere (doesn't matter where), then GitHub will link your commit to the Issue ticket, making documentation of the change easier to follow.
 
-Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! We'd like to give you credit for the work you do, and that's where it goes. Just add your name and your GitHub handle at the end of the document. If you'd like to become a long-term contributor to Primrose, please email me at [sean@notiontheory.com](mailto:sean@notiontheory.com?Subject=Joining Primrose) and tell me a bit about your background and what you're hoping to learn from working on open source software. We can chat about how we can make Primrose fit those goals for you.
+Also, don't forget to add your name to CONTRIBUTROS.md, if you haven't already! We'd like to give you credit for the work you do, and that's where it goes. Just add your name and your GitHub handle at the end of the document. If you'd like to become a long-term contributor to Primrose, please email me at [sean@seanmcbeth.com](mailto:sean@seanmcbeth.com?Subject=Joining Primrose) and tell me a bit about your background and what you're hoping to learn from working on open source software. We can chat about how we can make Primrose fit those goals for you.
 
 ### Making a Pull Request
 
